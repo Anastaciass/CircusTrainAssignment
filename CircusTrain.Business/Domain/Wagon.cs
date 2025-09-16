@@ -27,7 +27,7 @@ namespace CircusTrain.Business.Domain
             int remaining = CapacityMax - sum;
             return remaining;
         }
-
+        public int Capacity() { };
 
     }
 }
